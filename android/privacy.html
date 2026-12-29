@@ -34,58 +34,64 @@
   <section id="zh" lang="zh">
     <h2>隐私政策 · 简体中文</h2>
     <p>本政策适用于紫微·星图（Purple Star）Android 版（com.endpoint.ziweidoushu）。</p>
-    <h3>本机资料</h3>
-    <p>命盘输入、命盘档案、应用记录和偏好保存在设备上。邮箱登录使用本机保存的账户和凭据。应用不提供第三方登录、社区发帖或广告。通知由设备排程。导出时可能按需从 Google Fonts 加载字体。分享内容会交给你选用的应用或接收方。</p>
-    <h3>在线 AI</h3>
-    <p>在提供在线 AI 的版本中，这项功能默认关闭。你可在「我的 → 在线 AI」同意或撤销。启用后，打开使用在线 AI 的页面也可能自动把计算所需的数据发送给 Cloudflare 代理和 DeepSeek。因功能不同，数据可能包含你的命盘、合盘双方的盘面、性别、年龄、四柱、星座、牌阵、对话上下文或梦境。上述服务可能跨境处理数据。拒绝或撤销后仍可使用基础离线功能。撤销只停止后续在线 AI 处理。使用合盘前请先取得对方对其资料用于所选功能的同意。</p>
-    <h3>AI 举报</h3>
-    <p>提供在线 AI 举报功能时，仅在你确认后提交所选分类和可编辑的节选（最多 2,000 个 Unicode 码点）。应用不会自动附加完整聊天记录或其他内容。举报保存在 Cloudflare KV，保留 30 天。服务会为限制请求频率处理 IP 地址。</p>
-    <h3>Google Play 购买</h3>
-    <p>Google Play 处理付款、订阅与退款。应用使用购买状态来提供对应权益。应用不接收你的银行卡信息。</p>
-    <h3>管理与删除</h3>
-    <p>你可在应用的「设置 → 删除账户」清除本机邮箱账户和凭据。此操作不会删除与账户无关联的命盘、档案或本机记录。如需清除全部应用本机数据，可在 Android 设置里清除应用存储。清除后仍需通过 Google Play 管理订阅。如需在应用外申请删除账户及相关数据，或咨询、访问、更正由我们处理的数据，请向<a href="https://yeptechdoc.github.io/ziwei-legal/support.html">支持页</a>所列的公开邮箱发送申请。涉及 AI 举报时，建议附举报回执编号（如有）。请勿发送密码、完整命盘、聊天记录或其他敏感信息。账户只保存在设备上，我们无法远程删除本机账户或清除设备数据。</p>
+    <p>本页同时说明离线版和联网版。基础服务器已部署。联网版的邮件验证、AI 生成及 Google Play 服务端验单尚未接通，相关条目说明这些功能开放后的处理方式。</p>
+    <p>离线版如提供邮箱登录，账户和凭据只存当前设备，可在应用设置中删除。离线版不会创建服务器账户或同步命盘。</p>
+    <h3>账户与本机资料</h3>
+    <p>注册与找回密码需要可收信的邮箱。Resend 接收邮箱地址和验证码来发送邮件。Cloudflare D1 保存邮箱、可选昵称、随机账户 ID、密码校验信息及会话令牌哈希，用于登录和账户安全。验证码短期有效。服务会处理来源 IP 以限制请求频率。本机命盘、档案、历史和偏好保存在当前设备，换设备登录不会同步这些资料。导出可能按需加载 Google Fonts。分享内容会交给你选用的应用或接收方。</p>
+    <p>联网账号数据库 Cloudflare D1 部署在西欧。这个区域仅指账户数据库，邮件投递、Google Play、举报和 AI 服务可能在其他地区处理数据。</p>
+    <h3>购买和 AI 额度</h3>
+    <p>Google Play 处理付款、订阅和退款，应用不接收银行卡信息。服务端使用随机账户 ID 及加密保存的购买令牌向 Google Play 验证订单、同步权益。AI 账户保存余额、签到和扣次状态；额度流水记录随机请求编号、功能类型和扣次状态，已结算流水和签到记录保留约 30 天。</p>
+    <h3>在线 AI 和举报</h3>
+    <p>联网 AI 需要登录并另行同意，默认关闭，可在「我的 → 在线 AI」管理同意。启用后，打开相关页面也可能经 Cloudflare 向 DeepSeek 发送所需盘面、双方合盘资料、年龄、性别、四柱、星座、牌阵、近期对话或梦境。使用他人资料前请征得对方同意，请勿输入敏感信息。服务可能跨境处理数据。应用服务端的额度流水不保存提示词或回答正文。部分结果可保存在本机。撤回同意停止后续联网 AI 请求。主动举报时仅提交确认后的分类和可编辑节选（最多 2,000 个 Unicode 码点），记录在 Cloudflare KV 保存 30 天。</p>
+    <h3>删除与联系</h3>
+    <p>在应用设置中验证密码后删除服务端账户及其会话、余额、权益和购买关联记录。同邮箱再次注册不会自动转移旧账户权益。删除账户不会取消 Google Play 订阅，也不会清除本机档案和历史。可在 Android 设置中清除应用存储。外部删除申请请发至支持页所列公开邮箱。举报相关请求建议附回执编号，请勿发送密码、完整命盘或聊天记录。</p>
     <h3>支持页</h3>
     <p><a href="https://yeptechdoc.github.io/ziwei-legal/support.html">支持</a></p>
     <nav aria-label="相关页面">
       <a href="delete.html#zh">删除账户与数据</a>
+      <a href="terms.html#zh">服务条款</a>
     </nav>
   </section>
   <section id="zh-Hant" lang="zh-Hant">
     <h2>隱私權政策 · 繁體中文</h2>
     <p>本政策適用於紫微·星圖（Purple Star）Android 版（com.endpoint.ziweidoushu）。</p>
-    <h3>本機資料</h3>
-    <p>命盤輸入、命盤檔案、應用程式記錄和偏好儲存在裝置上。電子郵件登入使用本機儲存的帳戶和憑證。應用程式不提供第三方登入、社群發文或廣告。通知由裝置排程。匯出時可能按需從 Google Fonts 載入字型。分享內容會交給你選用的應用程式或接收方。</p>
-    <h3>線上 AI</h3>
-    <p>在提供線上 AI 的版本中，這項功能預設關閉。你可在「我的 → 線上 AI」同意或撤回同意。啟用後，開啟使用線上 AI 的頁面也可能自動將運算所需的資料傳送給 Cloudflare 代理服務和 DeepSeek。依功能而異，資料可能包含你的命盤、合盤雙方的盤面、性別、年齡、四柱、星座、牌陣、對話上下文或夢境。上述服務可能跨境處理資料。拒絕或撤回同意後仍可使用基本離線功能。撤回同意只會停止後續的線上 AI 處理。使用合盤前請先取得對方同意，方可將其資料用於選擇的功能。</p>
-    <h3>AI 檢舉</h3>
-    <p>提供線上 AI 檢舉功能時，僅在你確認後提交所選類別和可編輯的節錄（最多 2,000 個 Unicode 碼位）。應用程式不會自動附加完整對話記錄或其他內容。檢舉儲存在 Cloudflare KV，保留 30 天。服務會為限制請求頻率處理 IP 位址。</p>
-    <h3>Google Play 購買</h3>
-    <p>Google Play 處理付款、訂閱與退款。應用程式使用購買狀態來提供對應權益。應用程式不會取得你的信用卡或金融卡資訊。</p>
-    <h3>管理與刪除</h3>
-    <p>你可在應用程式的「設定 → 刪除帳戶」清除本機電子郵件帳戶和憑證。此操作不會刪除與帳戶無關聯的命盤、檔案或本機記錄。如需清除全部應用程式本機資料，可在 Android 設定中清除應用程式儲存空間。清除後仍需透過 Google Play 管理訂閱。如需在應用程式外申請刪除帳戶及相關資料，或諮詢、查閱、更正由我們處理的資料，請向<a href="https://yeptechdoc.github.io/ziwei-legal/support.html">支援頁面</a>所列的公開電子郵件地址傳送申請。若涉及 AI 檢舉，建議附上檢舉回執編號（如有）。請勿傳送密碼、完整命盤、對話記錄或其他敏感資訊。帳戶只儲存在裝置上，我們無法遠端刪除本機帳戶或清除裝置資料。</p>
+    <p>本頁同時說明離線版和連網版。基礎伺服器已部署。連網版的郵件驗證、AI 生成及 Google Play 伺服器驗單尚未接通，相關段落說明功能開放後的資料處理方式。</p>
+    <p>離線版如提供電子郵件登入，帳戶和憑證只儲存在目前的裝置，可在應用程式設定中刪除。離線版不會建立伺服器帳戶或同步命盤。</p>
+    <h3>帳戶與本機資料</h3>
+    <p>註冊及重設密碼需要可收信的電子郵件地址。Resend 會收到電子郵件地址和驗證碼以寄送郵件。Cloudflare D1 儲存電子郵件地址、選填暱稱、隨機帳戶 ID、密碼驗證資料及工作階段權杖雜湊，以提供登入及帳戶安全功能。驗證碼短期有效。服務會處理來源 IP 以限制請求頻率。命盤、檔案、歷史及偏好儲存在目前的裝置，換裝置登入不會同步這些資料。匯出時可能按需載入 Google Fonts。分享內容會交給你選用的應用程式或接收方。</p>
+    <p>連網帳戶資料庫 Cloudflare D1 部署在西歐。這個區域僅指帳戶資料庫，郵件投遞、Google Play、檢舉和 AI 服務可能在其他地區處理資料。</p>
+    <h3>購買及 AI 額度</h3>
+    <p>Google Play 處理付款、訂閱及退款，應用程式不會取得付款卡資訊。伺服器使用隨機帳戶 ID 和加密儲存的購買權杖向 Google Play 驗證訂單並同步權益。AI 帳戶保存餘額、簽到及扣次狀態。額度明細保存隨機請求編號、功能類型及扣次狀態，已結算的明細和簽到記錄保留約 30 天。</p>
+    <h3>線上 AI 及檢舉</h3>
+    <p>線上 AI 預設關閉，須登入並另行同意。你可在「我的 → 線上 AI」管理同意。啟用後，開啟相關頁面時也可能透過 Cloudflare 將所需盤面、雙方合盤資料、年齡、性別、四柱、星座、牌陣、近期對話或夢境傳送給 DeepSeek。使用他人資料前請取得對方同意，請勿輸入敏感資訊。服務可能跨境處理資料。應用程式伺服器的額度明細不儲存提示詞或回答正文。部分結果可儲存在本機。撤回同意會停止後續線上 AI 請求。主動檢舉時僅提交確認後的類別和可編輯節錄（最多 2,000 個 Unicode 碼位），記錄在 Cloudflare KV 保留 30 天。</p>
+    <h3>刪除及聯絡</h3>
+    <p>在應用程式設定中驗證密碼後，可刪除伺服器帳戶、工作階段、餘額、權益及購買關聯記錄。使用相同電子郵件重新註冊不會自動移轉原有權益。刪除帳戶不會取消 Google Play 訂閱，也不會清除本機檔案和歷史。你可在 Android 設定清除應用程式儲存空間。若要在應用程式外提出刪除要求，請寄信至支援頁面所列公開電子郵件地址。檢舉相關請求可附回執編號，請勿傳送密碼、完整命盤或對話記錄。</p>
     <h3>支援頁面</h3>
     <p><a href="https://yeptechdoc.github.io/ziwei-legal/support.html">支援</a></p>
     <nav aria-label="相關頁面">
       <a href="delete.html#zh-Hant">刪除帳戶與資料</a>
+      <a href="terms.html#zh-Hant">服務條款</a>
     </nav>
   </section>
   <section id="en" lang="en">
     <h2>Privacy policy · English</h2>
     <p>This policy applies to Purple Star for Android (com.endpoint.ziweidoushu).</p>
-    <h3>Data on your device</h3>
-    <p>Chart inputs, saved profiles, app records and preferences are stored on your device. Email sign-in uses a locally stored account and credentials. The app has no third-party sign-in, community posting or advertising. Notifications are scheduled on your device. Export may load fonts from Google Fonts on demand. When you share content, it goes to the app or recipient you choose.</p>
-    <h3>Online AI</h3>
-    <p>In versions that offer online AI, the feature is off by default. You can give or withdraw consent under Me → Online AI. Once enabled, opening a page that uses online AI may automatically send the information needed for the feature to a Cloudflare proxy and DeepSeek. Depending on the feature, this may include your chart or both people&#x27;s chart data for a compatibility reading, sex, age, Four Pillars, zodiac signs, card spreads, conversation context or dream descriptions. These services may process data across borders. You can still use basic offline features if you decline or withdraw consent. Withdrawing consent stops future online AI processing. Get the other person&#x27;s permission before using their information for a compatibility reading.</p>
-    <h3>Reporting an AI response</h3>
-    <p>Where AI reporting is available, a report is submitted only when you confirm it. It contains the category you choose and an excerpt you can edit, limited to 2,000 Unicode code points. The app does not automatically attach the full chat history or other content. Reports are stored in Cloudflare KV for 30 days. The service processes IP addresses to limit request rates.</p>
-    <h3>Google Play purchases</h3>
-    <p>Google Play handles payments, subscriptions and refunds. The app uses purchase status to provide the corresponding benefits. The app does not receive your payment card details.</p>
-    <h3>Manage and delete data</h3>
-    <p>In the app, go to Settings → Delete account to remove your local email account and credentials. This leaves charts, profiles and local records that are separate from your account on your device. To remove all local app data, clear the app&#x27;s storage in Android settings. Manage subscriptions separately in Google Play. To request deletion of your app account and related data outside the app, or to ask about, access or correct data we process, email the public address listed on the <a href="https://yeptechdoc.github.io/ziwei-legal/support.html">support page</a>. If your request concerns an AI report, include its receipt number if available. Please keep passwords, full charts, chat histories and other sensitive information out of your request. Your account is stored on your device. We cannot remotely delete your local account or erase data on your device.</p>
+    <p>This page covers both offline and connected editions. The base server is deployed. Email verification, AI generation, and server-side Google Play purchase verification are not connected yet. The relevant sections describe how these features will work when available.</p>
+    <p>If the offline edition offers email sign-in, it keeps the account and credentials on the current device. You can remove them in the app’s settings. The offline edition does not create a server account or sync charts.</p>
+    <h3>Account and device data</h3>
+    <p>Registration and password resets require an email address where you can receive mail. Resend receives the email address and verification code to deliver the message. Cloudflare D1 stores your email address, optional display name, random account ID, password verification data, and session token hashes for account access and security. Verification codes expire after a short period. The service processes source IP addresses to limit requests. Your charts, profiles, history, and preferences stay on your device and do not sync when you sign in on another device. Exports may load Google Fonts on demand. When you share, the content goes to the app or recipient you select.</p>
+    <p>The connected account database runs in Cloudflare D1 in Western Europe. This location applies to the account database. Email delivery, Google Play, reporting, and AI services may process data in other regions.</p>
+    <h3>Purchases and AI credits</h3>
+    <p>Google Play handles payments, subscriptions, and refunds. The app does not receive your card details. The server uses a random account ID and stores encrypted purchase tokens to verify purchases with Google Play and sync benefits. It stores your AI balance and check-in status. Credit records include a random request ID, feature type, and charge status. Settled credit records and check-in records are kept for about 30 days.</p>
+    <h3>Online AI and reporting</h3>
+    <p>Online AI is off by default and requires a signed-in account and separate consent. Manage consent under Me → Online AI. After you enable it, opening some pages may send the needed chart details, both parties’ compatibility data, age, sex, Four Pillars, zodiac signs, cards, recent conversation, or dream description to DeepSeek through Cloudflare. Get permission before using someone else’s details and avoid sensitive information. The services may process data across borders. Our server’s credit records contain no prompt or response text. Some results may be stored on your device. Withdrawing consent stops future online AI requests. If you report a response, only the category and editable excerpt you confirm (up to 2,000 Unicode code points) are submitted. Reports are kept in Cloudflare KV for 30 days.</p>
+    <h3>Deletion and contact</h3>
+    <p>Verify your password in the app’s settings to delete your server account, sessions, balance, benefits, and related purchase records. Re-registering with the same email address does not automatically transfer prior benefits. Deletion does not cancel a Google Play subscription or erase local charts and history. To erase local app data, clear the app’s storage in Android settings. To request deletion outside the app, email the public address listed on the support page. Include the receipt number for any affected AI report if available. Keep passwords, full charts, and chat histories out of your request.</p>
     <h3>Support</h3>
     <p><a href="https://yeptechdoc.github.io/ziwei-legal/support.html">Support</a></p>
     <nav aria-label="Related pages">
       <a href="delete.html#en">Delete account and data</a>
+      <a href="terms.html#en">Terms of service</a>
     </nav>
   </section>
 </main>
