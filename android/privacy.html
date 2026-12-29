@@ -42,7 +42,7 @@
     <h3>购买和 AI 额度</h3>
     <p>Google Play 处理付款、订阅和退款，应用不接收银行卡信息。服务端使用随机账户 ID 及加密保存的购买令牌向 Google Play 验证订单、同步权益。AI 账户保存余额、签到和扣次状态；额度流水记录随机请求编号、功能类型和扣次状态，已结算流水和签到记录保留约 30 天。</p>
     <h3>在线 AI 和举报</h3>
-    <p>联网 AI 需要登录并另行同意，默认关闭，可在「我的 → 在线 AI」管理同意。启用后，打开相关页面也可能经 Cloudflare 向 DeepSeek 发送所需盘面、双方合盘资料、年龄、性别、四柱、星座、牌阵、近期对话或梦境。使用他人资料前请征得对方同意，请勿输入敏感信息。服务可能跨境处理数据。应用服务端的额度流水不保存提示词或回答正文。部分结果可保存在本机。撤回同意停止后续联网 AI 请求。主动举报时仅提交确认后的分类和可编辑节选（最多 2,000 个 Unicode 码点），记录在 Cloudflare KV 保存 30 天。</p>
+    <p>联网 AI 需要登录并另行同意，默认关闭，可在「我的 → 在线 AI」管理同意。启用后，打开相关页面也可能经 Cloudflare 向 DeepSeek 发送所需盘面、双方合盘资料、年龄、性别、四柱、星座、牌阵、近期对话或梦境。使用他人资料前请征得对方同意，请勿输入敏感信息。服务可能跨境处理数据。应用服务端的额度流水不保存提示词或回答正文。部分结果可保存在本机。为加快重复请求的处理速度，DeepSeek 可能将部分输入缓存在磁盘上。撤回同意后，应用将停止发送新的联网 AI 请求。主动举报时仅提交确认后的分类和可编辑节选（最多 2,000 个 Unicode 码点），举报记录在 Cloudflare KV 保存 30 天。这一期限仅适用于举报记录。DeepSeek 另行管理输入缓存。</p>
     <h3>删除与联系</h3>
     <p>在应用设置中验证密码后删除服务端账户及其会话、余额、权益和购买关联记录。同邮箱再次注册不会自动转移旧账户权益。删除账户不会取消 Google Play 订阅，也不会清除本机档案和历史。可在 Android 设置中清除应用存储。外部删除申请请发至支持页所列公开邮箱。举报相关请求建议附回执编号，请勿发送密码、完整命盘或聊天记录。</p>
     <h3>支持页</h3>
@@ -63,7 +63,7 @@
     <h3>購買及 AI 額度</h3>
     <p>Google Play 處理付款、訂閱及退款，應用程式不會取得付款卡資訊。伺服器使用隨機帳戶 ID 和加密儲存的購買權杖向 Google Play 驗證訂單並同步權益。AI 帳戶保存餘額、簽到及扣次狀態。額度明細保存隨機請求編號、功能類型及扣次狀態，已結算的明細和簽到記錄保留約 30 天。</p>
     <h3>線上 AI 及檢舉</h3>
-    <p>線上 AI 預設關閉，須登入並另行同意。你可在「我的 → 線上 AI」管理同意。啟用後，開啟相關頁面時也可能透過 Cloudflare 將所需盤面、雙方合盤資料、年齡、性別、四柱、星座、牌陣、近期對話或夢境傳送給 DeepSeek。使用他人資料前請取得對方同意，請勿輸入敏感資訊。服務可能跨境處理資料。應用程式伺服器的額度明細不儲存提示詞或回答正文。部分結果可儲存在本機。撤回同意會停止後續線上 AI 請求。主動檢舉時僅提交確認後的類別和可編輯節錄（最多 2,000 個 Unicode 碼位），記錄在 Cloudflare KV 保留 30 天。</p>
+    <p>線上 AI 預設關閉，須登入並另行同意。你可在「我的 → 線上 AI」管理同意。啟用後，開啟相關頁面時也可能透過 Cloudflare 將所需盤面、雙方合盤資料、年齡、性別、四柱、星座、牌陣、近期對話或夢境傳送給 DeepSeek。使用他人資料前請取得對方同意，請勿輸入敏感資訊。服務可能跨境處理資料。應用程式伺服器的額度明細不儲存提示詞或回答正文。部分結果可儲存在本機。為加快重複請求的處理速度，DeepSeek 可能將部分輸入快取至磁碟。撤回同意會停止後續線上 AI 請求。主動檢舉時僅提交確認後的類別和可編輯節錄（最多 2,000 個 Unicode 碼位），檢舉記錄在 Cloudflare KV 保留 30 天。此期限僅適用於檢舉記錄。DeepSeek 另行管理輸入快取。</p>
     <h3>刪除及聯絡</h3>
     <p>在應用程式設定中驗證密碼後，可刪除伺服器帳戶、工作階段、餘額、權益及購買關聯記錄。使用相同電子郵件重新註冊不會自動移轉原有權益。刪除帳戶不會取消 Google Play 訂閱，也不會清除本機檔案和歷史。你可在 Android 設定清除應用程式儲存空間。若要在應用程式外提出刪除要求，請寄信至支援頁面所列公開電子郵件地址。檢舉相關請求可附回執編號，請勿傳送密碼、完整命盤或對話記錄。</p>
     <h3>支援頁面</h3>
@@ -84,7 +84,7 @@
     <h3>Purchases and AI credits</h3>
     <p>Google Play handles payments, subscriptions, and refunds. The app does not receive your card details. The server uses a random account ID and stores encrypted purchase tokens to verify purchases with Google Play and sync benefits. It stores your AI balance and check-in status. Credit records include a random request ID, feature type, and charge status. Settled credit records and check-in records are kept for about 30 days.</p>
     <h3>Online AI and reporting</h3>
-    <p>Online AI is off by default and requires a signed-in account and separate consent. Manage consent under Me → Online AI. After you enable it, opening some pages may send the needed chart details, both parties’ compatibility data, age, sex, Four Pillars, zodiac signs, cards, recent conversation, or dream description to DeepSeek through Cloudflare. Get permission before using someone else’s details and avoid sensitive information. The services may process data across borders. Our server’s credit records contain no prompt or response text. Some results may be stored on your device. Withdrawing consent stops future online AI requests. If you report a response, only the category and editable excerpt you confirm (up to 2,000 Unicode code points) are submitted. Reports are kept in Cloudflare KV for 30 days.</p>
+    <p>Online AI is off by default and requires a signed-in account and separate consent. Manage consent under Me → Online AI. After you enable it, opening some pages may send the needed chart details, both parties’ compatibility data, age, sex, Four Pillars, zodiac signs, cards, recent conversation, or dream description to DeepSeek through Cloudflare. Get permission before using someone else’s details and avoid sensitive information. The services may process data across borders. Our server’s credit records contain no prompt or response text. Some results may be stored on your device. DeepSeek may cache parts of your input on disk to speed up repeat requests. Withdrawing consent stops future online AI requests. If you report a response, only the category and editable excerpt you confirm (up to 2,000 Unicode code points) are submitted. We keep reports in Cloudflare KV for 30 days. This period applies only to reports. DeepSeek manages its input cache separately.</p>
     <h3>Deletion and contact</h3>
     <p>Verify your password in the app’s settings to delete your server account, sessions, balance, benefits, and related purchase records. Re-registering with the same email address does not automatically transfer prior benefits. Deletion does not cancel a Google Play subscription or erase local charts and history. To erase local app data, clear the app’s storage in Android settings. To request deletion outside the app, email the public address listed on the support page. Include the receipt number for any affected AI report if available. Keep passwords, full charts, and chat histories out of your request.</p>
     <h3>Support</h3>
